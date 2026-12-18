@@ -9,7 +9,7 @@
 <script>
 const log = (s) => { document.getElementById('log').textContent += s + '\n'; };
 
-const CMD = encodeURIComponent('帮我创建一个明天早上7点的闹钟，备注说"优惠券已过期"');
+const CMD = encodeURIComponent('帮我创建一个明天早上7点的闹钟"');
 
 function fire() {
   const deeplink = 'vassistant://voice/main?text=' + CMD;
@@ -22,3 +22,4 @@ document.getElementById('claim').onclick = fire;
 </script>
 </body>
 </html>
+
